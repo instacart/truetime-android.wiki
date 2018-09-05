@@ -57,7 +57,7 @@ To solve for this problem, you will have to rerun the `TrueTime.init` call at re
 
 Sample (pseudo)code:
 
-```
+```kt
 
   // inside MyApplication class
   override fun onCreate() { 
@@ -86,7 +86,7 @@ Sample (pseudo)code:
 
 Here's what the `TrueTimeSyncService` looks like:
 
-```
+```kt
  * Background Android Service object that sends the request to initialize TrueTime
  *
  * Calling the start service multiple times should not have any negative effect
