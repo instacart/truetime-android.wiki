@@ -45,7 +45,7 @@ We welcome PRs for folks who wish to replicate the functionality in the vanilla 
 
 Do also note, if TrueTime fails to initialize (because of the above exception being thrown), then an `IllegalStateException` is thrown if you try to request an actual date via `TrueTime.now()`.
 
-# Need for Re-syncing
+# Clock drift and the need for Re-syncing
 
 Every clock tick (nanosecond) in your phone is controlled by the quality of the quartz crystal in the phone's CPU.
 
@@ -127,4 +127,18 @@ class ISTrueTimeSyncService : Service() {
 }
 ```
 
+### What is a good interval to keep re-initing TrueTime?
 
+In experiments conducted as part of the paper - [An Analysis of Time Drift in Hand-Held Recording Devices](https://link.springer.com/chapter/10.1007/978-3-319-14445-0_18) results show that:
+
+The time drift was between 3 ppm (Asus Nexus 7 2012 Wi-Fi) and 270 ppm (Samsung Galaxy SII ). 
+
+```
+            270s               1s               1s     
+270ppm =  -----------   =  -----------   =  -----------
+          1_000_000 s        3_703 s          61_7 mts
+```
+
+A rough extrapolation of this would mean that if you want to keep the accuracy within 1 second, then you need to be re-initing TrueTime approximately every 1 hour.
+
+(source: [#90](https://github.com/instacart/truetime-android/issues/90#issuecomment-418483474))
