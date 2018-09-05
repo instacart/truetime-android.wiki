@@ -12,8 +12,4 @@ We have a [`BootCompletedBroadcastReceiver`](https://github.com/instacart/trueti
 
 ### clock drift
 
-Every clock tick (nanosecond) in your phone is controlled by the quality of the quartz crystal in the phone's CPU.
-
-If the quality of that quartz crystal is good, then it keeps time better. If it isn't that good, there's a chance again that there's a clock drift. This means that even if you get the TrueTime NTP call to successfully run through once, that isn't enough for the perpetuity of time. 
-
-You will have to rerun the `Truetime.init` call at regular/frequent intervals so you resynchronize with the true time. Have a look at the "How to use TrueTime section" for more details.
+You will have to rerun the `Truetime.init` call at regular/frequent intervals so you resynchronize with the true time. Have a look at [this section for more details on the why and how](https://github.com/instacart/truetime-android/wiki/Caveats---Gotchas#need-for-re-syncing).
