@@ -112,7 +112,6 @@ class ISTrueTimeSyncService : Service() {
                 .flatMap<LongArray> {
                     TrueTimeRx.initializeNtp("time.google.com")
                 }
-                .doOnSuccess(this::trackTrueTimeInit)
                 .doFinally { jobCurrentlyRunning = false }
                 .subscribeOn(Schedulers.io())
                 .subscribe(
