@@ -15,10 +15,10 @@ repositories {
 
 dependencies {
     // ...
-    compile 'com.github.instacart.truetime-android:library-extension-rx:<release-version>'
+    implementation 'com.github.instacart.truetime-android:library-extension-rx:<release-version>'
 
     // or if you want the vanilla version of Truetime:
-    compile 'com.github.instacart.truetime-android:library:<release-version>'
+    implementation 'com.github.instacart.truetime-android:library:<release-version>'
 }
 ```
 
