@@ -87,6 +87,7 @@ Sample (pseudo)code:
 Here's what the `TrueTimeSyncService` looks like:
 
 ```kt
+/**
  * Background Android Service object that sends the request to initialize TrueTime
  *
  * Calling the start service multiple times should not have any negative effect
@@ -125,6 +126,5 @@ class ISTrueTimeSyncService : Service() {
     // ...
 }
 ```
-
 
 
