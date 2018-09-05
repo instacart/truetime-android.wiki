@@ -26,7 +26,8 @@ dependencies {
 
 Importing `'com.github.instacart.truetime-android:library:<release-version>'` should be sufficient for this.
 
-Then you must initialize it in ```onCreate()``` in your class that extends```android.app.Application```.
+**Then you must initialize it in ```onCreate()``` in your class that extends```android.app.Application```.**
+
 ```java
 TrueTime.build().initialize();
 ```
@@ -45,7 +46,7 @@ Date noReallyThisIsTheTrueDateAndTime = TrueTime.now();
 
 If you're down to using [RxJava](https://github.com/ReactiveX/RxJava) then we go all the way and implement the full NTP. Use the nifty `initializeRx()` api which takes in an NTP pool server host.
 
-Again, you must initialize it in ```onCreate()``` in your class that extends```android.app.Application```.
+**Again, you must initialize it in ```onCreate()``` in your class that extends```android.app.Application```.**
 
 ```java
 TrueTimeRx.build()
