@@ -1,6 +1,8 @@
 ## Installation
 
-We use [Jitpack](https://jitpack.io) to host the library.
+We use [JitPack](https://jitpack.io) to host the library.
+
+[![](https://jitpack.io/v/instacart/truetime-android.svg)](https://jitpack.io/#instacart/truetime-android)
 
 Add this to your application's `build.gradle` file:
 
