@@ -108,7 +108,7 @@ class ISTrueTimeSyncService : Service() {
           Single
                 .fromCallable {
                     jobCurrentlyRunning = true
-                    Timber.tag(TAG).d("Running TrueTime init now")
+                    Timber.d("Running TrueTime init now")
                 }
                 .flatMap<LongArray> {
                     TrueTimeRx.initializeNtp("time.google.com")
