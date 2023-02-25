@@ -1,3 +1,5 @@
+⚠️ TrueTime is changing and this part of the wiki needs to be updated.
+
 # Notes/tips:
 
 * Each `initialize` call makes an SNTP network request. TrueTime needs to be `initialize`d only once ever, per device boot. Use TrueTime's `withSharedPreferencesCache` or `withCustomizedCache` option to make use of this feature and avoid repeated network request calls.
